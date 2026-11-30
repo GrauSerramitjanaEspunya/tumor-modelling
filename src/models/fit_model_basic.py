@@ -8,7 +8,8 @@ def loss_function(T_obs: np.ndarray, T_pred: np.ndarray) -> float:
     """
     Returns the MSE between the observed log RTV and the predicted log RTV of the tumor.
     """
-    return float(np.mean((np.log(T_obs) - np.log(T_pred)) ** 2))
+    T_pred_safe = np.maximum(T_pred, 1e-9)
+    return float(np.mean((np.log(T_obs) - np.log(T_pred_safe)) ** 2))
 
 
 def fit_model_basic(data: pd.DataFrame, seed: int, maxiter: int, popsize: int) -> pd.DataFrame:
