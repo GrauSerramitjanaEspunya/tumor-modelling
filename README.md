@@ -4,7 +4,7 @@ A discrete-time mechanistic modeling study quantifying glioma xenograft growth k
 
 Moving iteratively from global deterministic logistic and acquired-resistance formulations to a **discrete-time hierarchical truncated logistic model**, this repository implements bilevel parameter estimation, residual diagnostics, 5-fold cross-validation (with Bayesian fast-adaptation), cluster-level bootstrap uncertainty quantification, and local sensitivity analysis.
 
-The full IEEE-formatted manuscript is available directly in [`report.pdf`](report.pdf).
+The full report is available directly in [`report.pdf`](report.pdf).
 
 ## Repository Structure
 
@@ -17,7 +17,7 @@ The full IEEE-formatted manuscript is available directly in [`report.pdf`](repor
 │   ├── 04_improved-model-fitting.ipynb        # Hierarchical truncated model (Day <= 15) bilevel fit
 │   ├── 05_improved-model-validation.ipynb     # Residual tests, Durbin-Watson, 5-fold CV, bootstrap & sensitivity
 │   └── 06_improved_model_interpretation.ipynb # Parameter interpretation & literature benchmark
-├── src/                                       # Core reusable Python modules
+├── src/                                       
 │   ├── data_processing/
 │   │   └── preprocess.py                      # Data loading and cleaning
 │   └── models/
@@ -29,7 +29,7 @@ The full IEEE-formatted manuscript is available directly in [`report.pdf`](repor
 │       └── fit_improved_model.py              # Bilevel optimization (Differential Evolution + L-BFGS-B)
 ├── .gitignore
 ├── README.md
-├── report.pdf                                 # Final IEEE-formatted report
+├── report.pdf                                 # Final report
 └── requirements.txt                           # Python dependencies
 
 ```
