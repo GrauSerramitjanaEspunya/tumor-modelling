@@ -1,4 +1,3 @@
-```markdown
 # Mechanistic Modelling of Tumor Growth and Treatment Response in Xenograft Mice: A Discrete-Time Hierarchical Logistic Approach
 
 A discrete-time mechanistic modeling study quantifying glioma xenograft growth kinetics and treatment efficacy across untreated control, drug monotherapy, radiation monotherapy, and combination therapy cohorts. 
